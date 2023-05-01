@@ -83,5 +83,5 @@ On this page, one will be able to sign up as a user and login to your profile. T
 
 
 # Use-case diagram
-
+Below is the use case diagram that was drafted for the functional requirements above. This served as our roadmap for developing the application.
 ![image](https://user-images.githubusercontent.com/36567914/235455568-8a5fa6bd-1da0-4b63-81c8-fceca4245458.png)
