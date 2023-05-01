@@ -232,3 +232,5 @@ There will exist one for each province and one for the global leaderboard.
 }
 
 ```
+# Database UML Diagram
+![image](https://user-images.githubusercontent.com/36567914/235477606-d53a5ee3-6c99-46e7-938f-59ac89aac092.png)
