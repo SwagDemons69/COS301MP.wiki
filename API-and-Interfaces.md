@@ -1,4 +1,5 @@
 # API and Interfaces
+The interfaces and APIs used throughout the project are listed beneath. Refer to the database design for further insights.
 
 ## APIs
 ### Blip:
