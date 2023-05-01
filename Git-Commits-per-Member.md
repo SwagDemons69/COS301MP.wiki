@@ -4,19 +4,19 @@ The Git commit numbers do not necessarily measure the amount of effort the user 
 
 ***
 
-| Commits | Name                       |
+| Commits | Name                     |
 |-------|----------------------------|
-| 97    | Jake Mileham               |
-| 77    | Dino Gironi                |
-| 49    | Netshifhefhe Unarine Leo   |
-| 49    | Tumi Pare                  |
-| 37    | Robert Officer             |
-| 44    | Conrad Strasheim           |
-| 25    | Wian Du Toit           |
-| 23    | Emito Khoza                |
-| 16    | MatjereJ                   |
-| 16    | Mduduzi Sibiya             |
-| 13    | Lukas Anthonissen          |
-| 11    | Karel Smit                 |
-| 8     | Ruan Rossouw               |
+| 156    | Jake Mileham              |
+| 114    | Dino Gironi               |
+| 49     | Netshifhefhe Unarine Leo  |
+| 50     | Tumi Pare                 |
+| 38     | Robert Officer            |
+| 46     | Conrad Strasheim          |
+| 25     | Wian Du Toit              | 
+| 23     | Emito Khoza               |
+| 16     | MatjereJ                  |
+| 16     | Mduduzi Sibiya            |
+| 13     | Lukas Anthonissen         |
+| 20     | Karel Smit                |
+| 8      | Ruan Rossouw              |
 
