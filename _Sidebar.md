@@ -11,7 +11,11 @@
    - [Database Design](https://github.com/SwagDemons69/COS301MP/wiki/Database-Design)
    - **API**
      - [API and Interfaces](https://github.com/SwagDemons69/COS301MP/wiki/API-and-Interfaces)
-     - [API Endpoints](https://github.com/SwagDemons69/COS301MP/wiki/API-Endpoints) **Diagrams**
+     - [API Endpoints](https://github.com/SwagDemons69/COS301MP/wiki/API-Endpoints) 
+
+***
+
+**Diagrams**
   - [Class Diagram](https://github.com/SwagDemons69/COS301MP/wiki/Class-Diagram)
   - [Flowchart Diagram](https://github.com/SwagDemons69/COS301MP/wiki/Flowchart-Diagram)
 
