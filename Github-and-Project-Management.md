@@ -6,7 +6,7 @@ This was used throughout the development lifecycle to monitor the progress of al
 
 We used pull requests to merge [branches](https://github.com/SwagDemons69/COS301MP/branches) during the development process.
 
-# Meetings
+# [Meetings](https://drive.google.com/drive/folders/1BPnTJiewCxjl2n2kwYIMPy1Yu2vj_4gQ?usp=share_link)
 
 ## Initial Meetings
 There were three meetings held where we were the entire development team. The goal of these meetings were to:
@@ -14,7 +14,7 @@ There were three meetings held where we were the entire development team. The go
 * Identify project vision
 * Identify functional requirements and delegate work as necessary
 
-## Later Meetings
+## [Later Meetings](https://drive.google.com/drive/folders/1uLhu2Vu-lXBgUVr79dSxTy01GZeZI7mK?usp=share_link)
 
 From there on forward, meetings followed in small groups and larger groups as required by hand offs. A typical scrum process could be described as:
 * Design starts design process on Figma
