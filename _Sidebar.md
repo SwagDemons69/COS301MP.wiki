@@ -1,6 +1,5 @@
 #### General Documentation
    - [Home](https://github.com/SwagDemons69/COS301MP/wiki)
-   - [Introduction](https://github.com/SwagDemons69/COS301MP/wiki/Introduction)
    - [Readme and Setup](https://github.com/SwagDemons69/COS301MP/wiki/Readme-and-Setup)
    - [Business Analysis](https://github.com/SwagDemons69/COS301MP/wiki/Business-Analysis)
    - [Architecture](https://github.com/SwagDemons69/COS301MP/wiki/Architecture)
