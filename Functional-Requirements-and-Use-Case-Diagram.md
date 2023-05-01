@@ -80,3 +80,8 @@ On this page, one will be able to sign up as a user and login to your profile. T
 * Entering your username/email address
   * Then be able to sign up (depending on user history).
   * Or login (depending on user history).
+
+
+# Use-case diagram
+
+![image](https://user-images.githubusercontent.com/36567914/235455568-8a5fa6bd-1da0-4b63-81c8-fceca4245458.png)
