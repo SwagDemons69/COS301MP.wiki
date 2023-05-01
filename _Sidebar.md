@@ -16,5 +16,5 @@
   - [Git Commits per Member](https://github.com/SwagDemons69/COS301MP/wiki/Git-Commits-per-Member)
   - [Github and Project Management](https://github.com/SwagDemons69/COS301MP/wiki/Github-and-Project-Management)
 ### Testing
-     - [Test Log](https://github.com/SwagDemons69/COS301MP/wiki/Test-Log)
+  - [Test Log](https://github.com/SwagDemons69/COS301MP/wiki/Test-Log)
 
