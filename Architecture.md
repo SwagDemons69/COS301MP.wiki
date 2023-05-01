@@ -1,4 +1,4 @@
-# Architectural PAtterns
+# Architectural Patterns
 
 The following are the architectural patterns used in each [functional requirement](https://github.com/SwagDemons69/COS301MP/wiki/Functional-Requirements-and-Use-Case-Diagram):
 
