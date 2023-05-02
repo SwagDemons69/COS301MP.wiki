@@ -10,8 +10,6 @@ We started by naming the units of the currency. Kronos is the Greek titan of tim
 | Likes given               |           |           | x       | 10            |
 | Likes received            | x         |           |         | Unlimited     |
 | Comments                  |           |           | x       | Unlimited     |
-| Comment-likes given       |           |           | x       | 10            |
-| Comment-likes received    | x         |           |         | Unlimited     |
 | Sharing posts inside app  |           |           | x       |               |
 | Sharing posts outside app |           |           | x       |               |
 | Views                     |           |           | x       |               |
